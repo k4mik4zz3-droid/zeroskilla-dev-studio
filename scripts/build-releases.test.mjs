@@ -43,6 +43,21 @@ test('Enchant Audio: tylko kanał Android ze ścisłą nazwą paczki, strona i k
  assert.match(page,/data-project="enchant-audio"/);
  assert.match(page,/id="latest-downloads"/);assert.match(page,/id="download-list"/);
 });
+test('Miernik Baterii: tylko kanał Android ze ścisłą nazwą paczki, strona i karta istnieją',async()=>{
+ const rows=[
+  release('miernik-baterii-android-v1.0.0',['Miernik-Baterii-v1.0.0.apk']),
+  release('miernik-baterii-android-v9.0.0',['Miernik-Baterii-v9.0.0-debug.apk']),
+  release('miernik-baterii-windows-v1.0.0',['Miernik-Baterii-v1.0.0-Windows-x64.zip'])
+ ];
+ const versions=buildCatalog(rows,{},repo).releases['miernik-baterii'].versions;
+ assert.deepEqual(versions.map(x=>[x.channel,x.version,x.files[0].name]),[['android','v1.0.0','Miernik-Baterii-v1.0.0.apk']]);
+ assert.equal(parseTag('miernik-baterii-windows-v1.0.0'),null);
+ const home=await readFile(new URL('../dist/index.html',import.meta.url),'utf8');
+ const page=await readFile(new URL('../dist/miernik-baterii.html',import.meta.url),'utf8');
+ assert.match(home,/"id":\s*"miernik-baterii"/);
+ assert.match(page,/data-project="miernik-baterii"/);
+ assert.match(page,/id="latest-downloads"/);assert.match(page,/id="download-list"/);
+});
 test('launcher: osobne zweryfikowane wydania Android i Windows',()=>{
  const rows=[
   release('zeroskilla-launcher-android-v0.2.1',['ZeroSkilla-Dev-Studio-Launcher-v0.2.1.apk']),
