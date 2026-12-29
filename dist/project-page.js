@@ -107,28 +107,5 @@
   }
   if(globalThis.ZeroSkillaReleases)globalThis.ZeroSkillaReleases.watch(updateReleases,releaseError);
   else fetch('./releases.json',{cache:'no-store'}).then(response=>{if(!response.ok)throw Error('Manifest niedostępny');return response.json()}).then(updateReleases).catch(releaseError);
-  const gallery=[...document.querySelectorAll('.gallery-open')];
-  const dialog=$('gallery-dialog');
-  let currentImage=0;
-  function showImage(index){
-    currentImage=(index+gallery.length)%gallery.length;
-    const button=gallery[currentImage];
-    $('lightbox-image').src=button.dataset.image;
-    $('gallery-original').href=button.dataset.image;
-    $('lightbox-image').alt=button.querySelector('img').alt;
-    $('lightbox-caption').textContent=button.dataset.caption;
-    $('gallery-count').textContent=(currentImage+1)+' / '+gallery.length;
-    $('gallery-prev').disabled=gallery.length<2;
-    $('gallery-next').disabled=gallery.length<2;
-  }
-  gallery.forEach((button,index)=>button.addEventListener('click',()=>{showImage(index);dialog.showModal()}));
-  $('gallery-prev').addEventListener('click',()=>showImage(currentImage-1));
-  $('gallery-next').addEventListener('click',()=>showImage(currentImage+1));
-  $('gallery-close').addEventListener('click',()=>dialog.close());
-  dialog.addEventListener('click',(event)=>{if(event.target===dialog)dialog.close()});
-  dialog.addEventListener('keydown',(event)=>{
-    if(event.key==='ArrowRight'){event.preventDefault();showImage(currentImage+1)}
-    if(event.key==='ArrowLeft'){event.preventDefault();showImage(currentImage-1)}
-  });
   $('year').textContent=new Date().getFullYear();
 })();

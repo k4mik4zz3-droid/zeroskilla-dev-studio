@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./studio.css?v=1697bf1c43df">
+  <link rel="stylesheet" href="./showcase.css?v=a21530f5ee91">
 </head>
 <body>
   <header class="topbar">
@@ -24,6 +25,7 @@
       <div class="navlinks" id="main-navigation">
         <a href="#projekty" data-view="all">Projekty</a>
         <a href="#pobieranie">Jak pobrać</a>
+        <a href="./zeroskilla-launcher.html">Launcher</a>
         <a href="#o-nas">O studiu</a>
       </div>
       <div class="nav-actions">
@@ -34,36 +36,28 @@
   </header>
 
   <main id="start">
-    <div class="container">
-      <section class="hero" aria-labelledby="hero-heading">
-        <div class="hero-copy">
-          <span class="kicker"><i></i> ZERO SKILLA. WIELE POMYSŁÓW.</span>
-          <h1 id="hero-heading">Gry. Aplikacje.<br><em>Jedno miejsce.</em></h1>
-          <p class="lead">Poznaj projekty ZeroSkilla Dev Studio. Odkrywaj nowe funkcje, sprawdzaj aktualne wydania i pobieraj nasze gry oraz aplikacje na Androida i Windows.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projekty" data-view="all">Przeglądaj projekty <span aria-hidden="true">↗</span></a>
-            <a class="button button-secondary" href="#pobieranie">Jak pobierać? <span aria-hidden="true">↓</span></a>
-          </div>
-          <div class="hero-meta">
-            <div><strong>07</strong><span>Projektów w katalogu</span></div>
-            <div><strong>02</strong><span>Platformy</span></div>
-            <div><strong>∞</strong><span>Pomysłów na rozwój</span></div>
-          </div>
+    <section class="studio-cover" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="platform-line"><span>ANDROID</span> <b></b> WINDOWS</div>
+        <h1 id="hero-heading">Gry i aplikacje<br>od <em>ZeroSkilla.</em></h1>
+        <p>Od wypraw w Infernal Rift po własne szkice i projekty 3D. Zobacz, jak działają nasze gry i narzędzia.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projekty" data-view="all">Zobacz projekty ↓</a>
+          <a class="button button-secondary" href="./zeroskilla-launcher.html"><img src="./favicon.svg" width="21" height="21" alt="">Pobierz launcher</a>
         </div>
-      </section>
-    </div>
+      </div>
+    </section>
 
 
     <section id="projekty" class="catalog container" aria-labelledby="catalog-heading">
       <div class="section-top">
-        <div><p class="eyebrow">NASZE PROJEKTY</p><h2 id="catalog-heading" tabindex="-1">Wybierz coś dla siebie<span style="color:#ff745e">.</span></h2><p class="section-description">Od mrocznych światów RPG po narzędzia na co dzień. Jeden katalog, w którym znajdziesz informacje o wszystkich naszych projektach.</p></div>
-        <span class="count-badge" id="count">7 projektów</span>
+        <h2 id="catalog-heading" tabindex="-1">Nasze projekty<span class="title-dot">.</span></h2><span class="count-badge" id="count">9 projektów</span>
       </div>
       <div class="controls">
         <div class="filters" aria-label="Kategorie projektów">
           <button class="filter active" type="button" data-filter="wszystkie" aria-pressed="true">Wszystkie</button>
           <button class="filter" type="button" data-filter="gry" aria-pressed="false">Gry</button>
-          <button class="filter" type="button" data-filter="aplikacje" aria-pressed="false">Aplikacje i narzędzia</button>
+          <button class="filter" type="button" data-filter="aplikacje" aria-pressed="false">Aplikacje</button>
         </div>
         <div class="search-wrap"><input id="search" type="search" placeholder="Szukaj projektu..." aria-label="Szukaj projektu"><select id="platform" aria-label="Wybierz platformę"><option value="wszystkie">Wszystkie systemy</option><option value="Android">Android</option><option value="Windows">Windows</option></select></div>
       </div>
@@ -72,7 +66,7 @@
     </section>
 
     <section id="pobieranie" class="explain container" aria-labelledby="download-heading">
-      <div class="section-top"><div><p class="eyebrow">CENTRUM POBIERANIA</p><h2 id="download-heading">Twoje wersje w jednym miejscu<span style="color:#ff745e">.</span></h2><p class="section-description">Android: pliki APK. Windows: przenośne paczki ZIP, jeśli program nie ma instalatora. Przy każdym projekcie znajdziesz najnowsze dostępne pliki oraz instrukcję uruchomienia.</p></div></div>
+      <div class="section-top"><div><p class="eyebrow">CENTRUM POBIERANIA</p><h2 id="download-heading">Twoje wersje w jednym miejscu<span style="color:#ff745e">.</span></h2><p class="section-description">Wybierz plik APK na Androida lub paczkę ZIP na Windows. Na stronie każdego projektu znajdziesz aktualne wersje i instrukcję uruchomienia.</p></div></div>
       <div class="explain-grid">
         <div class="explain-pane">
           <div class="eyebrow-icon">↓</div>
@@ -81,7 +75,7 @@
           <ol class="steps">
             <li><b>1</b><span>Wybierz grę lub aplikację z katalogu.</span></li>
             <li><b>2</b><span>Na stronie projektu pobierz paczkę dla swojego systemu.</span></li>
-            <li><b>3</b><span>Pobierz plik. APK zainstaluj na Androidzie; ZIP dla Windows rozpakuj, a następnie uruchom aplikację z wypakowanego katalogu.</span></li>
+            <li><b>3</b><span>Pobierz plik. APK zainstaluj na Androidzie. ZIP dla Windows rozpakuj, a następnie uruchom aplikację z wypakowanego katalogu.</span></li>
           </ol>
         </div>
       </div>
@@ -117,7 +111,7 @@
       "Android",
       "Windows"
     ],
-    "description": "Mroczne RPG akcji. Najnowsze wydania na własnym silniku oraz Unity, osobno dla Androida i Windows.",
+    "description": "Wybierz bohatera, zbieraj wyposażenie i walcz w Szczelinach. Trzy wersje gry, w tym Unreal w launcherze.",
     "tags": [
       "Action RPG",
       "Fantasy",
@@ -127,7 +121,12 @@
     "color": "#ff9475",
     "from": "#501e24",
     "glow": "#a42d2c8c",
-    "details": "Gra action RPG osadzona w świecie mrocznych szczelin. Wersje na własnym silniku to wydania natywne Android, a Unity oferuje APK na Androida i paczki ZIP dla Windows."
+    "details": "Gra action RPG osadzona w świecie mrocznych szczelin. Wersje na własnym silniku to wydania natywne Android, a Unity oferuje APK na Androida i paczki ZIP dla Windows.",
+    "iconPath": "shots/icon-infernal-rift.webp",
+    "covers": [
+      "./shots/sm-infernal-rift-prolog.webp",
+      "./shots/sm-infernal-rift-walka.webp"
+    ]
   },
   {
     "id": "moj-notatnik",
@@ -149,7 +148,12 @@
     "color": "#b8a7ff",
     "from": "#2e2855",
     "glow": "#5648c087",
-    "details": "Aplikacja do zapisywania i organizowania notatek na Androidzie i Windows. Obejmuje notatki, załączniki, przypomnienia i synchronizację. Dostępne paczki znajdziesz poniżej, osobno dla Androida i Windows. Wczesna wersja Windows wymaga własnej konfiguracji Google Desktop do synchronizacji; pełnej zgodności funkcji z Androidem jeszcze nie potwierdzono."
+    "details": "Aplikacja do zapisywania i organizowania notatek na Androidzie i Windows. Obejmuje notatki, załączniki, przypomnienia i synchronizację. Dostępne paczki znajdziesz poniżej, osobno dla Androida i Windows. Wczesna wersja Windows wymaga własnej konfiguracji Google Desktop do synchronizacji; pełnej zgodności funkcji z Androidem jeszcze nie potwierdzono.",
+    "iconPath": "shots/icon-moj-notatnik.webp",
+    "covers": [
+      "./shots/sm-moj-notatnik-edytor.webp",
+      "./shots/sm-moj-notatnik-telefon.webp"
+    ]
   },
   {
     "id": "volvio-scanner",
@@ -167,7 +171,12 @@
     "color": "#97d4aa",
     "from": "#193d38",
     "glow": "#287d667e",
-    "details": "Aplikacja do odczytu parametrów diagnostycznych pojazdu z wykorzystaniem interfejsu ELM327."
+    "details": "Aplikacja do odczytu parametrów diagnostycznych pojazdu z wykorzystaniem interfejsu ELM327.",
+    "iconPath": "shots/icon-volvio-scanner.webp",
+    "covers": [
+      "./shots/sm-volvio-scanner-pulpit.webp",
+      "./shots/sm-volvio-scanner-adapter.webp"
+    ]
   },
   {
     "id": "encloser-cad",
@@ -185,7 +194,12 @@
     "color": "#e6c890",
     "from": "#4b3a24",
     "glow": "#b18b4f80",
-    "details": "Aplikacja do parametrycznego konstruowania obudów i komponentów montażowych. Wersja 0.12.0 korzysta z Direct3D; wcześniejsze zgłoszenie zawieszania Windows nie ma jeszcze pełnej akceptacji użytkownika. Zapisuj projekt przed pracą."
+    "details": "Aplikacja do parametrycznego konstruowania obudów i komponentów montażowych. Wersja 0.12.0 korzysta z Direct3D; wcześniejsze zgłoszenie zawieszania Windows nie ma jeszcze pełnej akceptacji użytkownika. Zapisuj projekt przed pracą.",
+    "iconPath": "shots/icon-encloser-cad.webp",
+    "covers": [
+      "./shots/sm-encloser-cad-model.webp",
+      "./shots/sm-encloser-cad-wymiary.webp"
+    ]
   },
   {
     "id": "padbridge",
@@ -203,7 +217,12 @@
     "color": "#a6c6ff",
     "from": "#233250",
     "glow": "#4367ab83",
-    "details": "Projekt narzędzia komputerowego do obsługi padów różnych producentów, zmiany mapowania przycisków oraz emulacji kontrolerów."
+    "details": "Projekt narzędzia komputerowego do obsługi padów różnych producentów, zmiany mapowania przycisków oraz emulacji kontrolerów.",
+    "iconPath": "shots/icon-padbridge.webp",
+    "covers": [
+      "./shots/sm-padbridge-tester.webp",
+      "./shots/sm-padbridge-pady.webp"
+    ]
   },
   {
     "id": "rysownik",
@@ -211,15 +230,27 @@
     "type": "aplikacje",
     "typeLabel": "Aplikacja / Rysowanie",
     "platform": "Android / Windows",
-    "platforms": ["Android", "Windows"],
+    "platforms": [
+      "Android",
+      "Windows"
+    ],
     "description": "Rysowanie, kształty i tekst w edytorze z warstwami oraz osią operacji.",
-    "tags": ["Rysowanie", "Warstwy", "Android / Windows"],
+    "tags": [
+      "Rysowanie",
+      "Warstwy",
+      "Android / Windows"
+    ],
     "icon": "✎",
     "color": "#cbb7ff",
     "from": "#302251",
     "glow": "#8156db88",
     "status": "Wczesna wersja",
-    "details": "Rysownik to edytor grafiki na Androida i Windows. Pierwsza wersja 0.10.0 jest nadal rozwijana; edytory używają osobnych formatów projektów."
+    "details": "Rysownik to edytor grafiki na Androida i Windows.",
+    "iconPath": "rysownik-icon.png",
+    "covers": [
+      "./shots/sm-rysownik-edycja.webp",
+      "./shots/sm-rysownik-kopia.webp"
+    ]
   },
   {
     "id": "enchant-audio",
@@ -227,15 +258,25 @@
     "type": "aplikacje",
     "typeLabel": "Aplikacja / Dźwięk",
     "platform": "Android",
-    "platforms": ["Android"],
+    "platforms": [
+      "Android"
+    ],
     "description": "Korektor dźwięku dla całego telefonu: 15 pasm, wzmocnienie głośności, bas, soprany i dźwięk przestrzenny.",
-    "tags": ["Korektor", "Dźwięk", "Android"],
+    "tags": [
+      "Korektor",
+      "Dźwięk",
+      "Android"
+    ],
     "icon": "♫",
     "color": "#9d8cff",
     "from": "#23204a",
     "glow": "#5b6cff88",
-    "status": "Pierwsza wersja",
-    "details": "Enchant Audio podpina korektor, wzmocnienie głośności i efekty przestrzenne do dźwięku telefonu z Androidem. Pierwsza wersja 1.0.0."
+    "details": "Enchant Audio podpina korektor, wzmocnienie głośności i efekty przestrzenne do dźwięku telefonu z Androidem.",
+    "iconPath": "enchant-audio-icon.png",
+    "covers": [
+      "./shots/sm-enchant-audio-start.webp",
+      "./shots/sm-enchant-audio-scena.webp"
+    ]
   },
   {
     "id": "miernik-baterii",
@@ -243,15 +284,25 @@
     "type": "aplikacje",
     "typeLabel": "Aplikacja / Narzędzie",
     "platform": "Android",
-    "platforms": ["Android"],
+    "platforms": [
+      "Android"
+    ],
     "description": "Pomiar ładowania i rozładowywania baterii telefonu: prąd, moc, ładunek, zużycie aplikacji i wszystkie parametry baterii.",
-    "tags": ["Bateria", "Pomiary", "Android"],
+    "tags": [
+      "Bateria",
+      "Pomiary",
+      "Android"
+    ],
     "icon": "⚡",
     "color": "#ffb23e",
     "from": "#3a2a12",
     "glow": "#ff8a3d88",
-    "status": "Pierwsza wersja",
-    "details": "Miernik Baterii mierzy prąd i moc baterii telefonu z Androidem, zapisuje sesje ładowania i pracy na baterii oraz pokazuje zużycie aplikacji. Pierwsza wersja 1.0.0."
+    "details": "Miernik Baterii mierzy prąd i moc baterii telefonu z Androidem, zapisuje sesje ładowania i pracy na baterii oraz pokazuje zużycie aplikacji.",
+    "iconPath": "miernik-baterii-icon.png",
+    "covers": [
+      "./shots/sm-miernik-baterii-teraz.webp",
+      "./shots/sm-miernik-baterii-sesje.webp"
+    ]
   },
   {
     "id": "zeroskilla-launcher",
@@ -259,14 +310,26 @@
     "type": "aplikacje",
     "typeLabel": "Aplikacja / Biblioteka",
     "platform": "Android / Windows",
-    "platforms": ["Android", "Windows"],
+    "platforms": [
+      "Android",
+      "Windows"
+    ],
     "description": "Twoje gry i aplikacje studia w jednej bibliotece. Pobieraj, instaluj i uruchamiaj je wprost z launchera.",
-    "tags": ["Biblioteka", "Android", "Windows"],
+    "tags": [
+      "Biblioteka",
+      "Android",
+      "Windows"
+    ],
     "icon": "Z/",
     "color": "#ffab94",
     "from": "#4b292c",
     "glow": "#a7504185",
-    "details": "Launcher zbiera publiczne wydania na dany system, sprawdza ich integralność i pozwala przypiąć skrót do gry lub aplikacji."
+    "details": "Launcher zbiera publiczne wydania na dany system, sprawdza ich integralność i pozwala przypiąć skrót do gry lub aplikacji.",
+    "iconPath": "favicon.svg",
+    "covers": [
+      "./shots/sm-zeroskilla-launcher-katalog.webp",
+      "./shots/sm-zeroskilla-launcher-odkrywaj.webp"
+    ]
   }
 ];
     const state = {filter:"wszystkie",platform:"wszystkie",query:"",readyOnly:false,releases:{}};
@@ -290,16 +353,18 @@
     }
     const latestDate=(id)=>versionsFor(id).reduce((date,v)=>filesFor(v).length&&String(v.date||"")>date?String(v.date):date,"");
     function cardHtml(p){
-      const versions=versionsFor(p.id),ready=totalFiles(p.id)>0,url='./'+p.id+'.html';
-      const version=ready?(p.id==="infernal-rift"?(versions.length===1?"1 wydanie":versions.length+" wydania"):escapeHtml(versions[0].version)):escapeHtml(p.status||"W przygotowaniu");
+      const ready=totalFiles(p.id)>0,url='./'+p.id+'.html';
+
+      const latest=versionsFor(p.id).filter(v=>filesFor(v).length);
+      const releaseLabel=latest.map(v=>[v.engine,v.files[0].platform,v.version].filter(Boolean).join(" ")).join(" · ");
+      const galleryUrl=url+(state.platform==="wszystkie"?"":"?system="+state.platform)+"#galeria";
       const action='<a class="download-btn'+(ready?'':' pending')+'" href="'+url+(ready?'#pobierz':'')+'">'+(ready?'↓ '+(p.id==="infernal-rift"?'Wybierz wydanie':'Pobierz'):'Poznaj projekt ↗')+'</a>';
       return [
-        '<article class="project-card" style="--art-from:',p.from,';--art-glow:',p.glow,';--icon-color:',p.color,'">',
-          '<div class="card-art"><span class="card-platform">',escapeHtml(p.platform),'</span><span class="card-art-icon" aria-hidden="true">',p.icon,'</span></div>',
-          '<div class="card-content"><div class="card-type">',escapeHtml(p.typeLabel),'</div><h3><a class="project-link" href="',url,'">',escapeHtml(p.title),'</a></h3>',
-          '<p class="card-desc">',escapeHtml(p.description),'</p><div class="card-tags">',p.tags.map((t)=>'<span>'+escapeHtml(t)+'</span>').join(""),'</div>',
-          '<div class="release-row"><div>WYDANIA<strong>',version,'</strong></div><span><i class="release-dot ',ready?'ready':'','"></i>',ready?'Pobierz z GitHub':p.status?'Sprawdź szczegóły':'Oczekuje na paczkę','</span></div>',
-          '<div class="card-actions">',action,'</div></div>',
+        '<article class="project-card" data-app="',p.id,'" style="--art-from:',p.from,';--art-glow:',p.glow,';--icon-color:',p.color,'">',
+          '<div class="app-preview" aria-hidden="true"><img src="',p.covers[0],'" alt="" loading="lazy"><img src="',p.covers[1],'" alt="" loading="lazy"></div>',
+          '<div class="card-content"><div class="app-heading"><img class="app-icon" src="./',p.iconPath,'" alt="" width="50" height="50"><div><div class="card-type">',escapeHtml(p.platform),'</div><h3><a class="project-link" href="',url,'">',escapeHtml(p.title),'</a></h3></div></div>',
+          '<p class="card-desc">',escapeHtml(p.description),'</p>',
+          ready?'<div class="app-version">'+escapeHtml(releaseLabel)+'</div>':'', '<div class="card-actions"><a class="app-gallery" href="',galleryUrl,'">Galeria ↗</a>',action,'</div></div>',
         '</article>'
       ].join("");
     }

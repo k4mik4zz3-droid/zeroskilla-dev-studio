@@ -24,7 +24,7 @@ test('Rysownik: strona i karta jawnie informują o testowej wersji',async()=>{
  assert.match(home,/"id":\s*"rysownik"/);
  assert.match(home,/"status":\s*"Wczesna wersja"/);
  assert.match(page,/data-project="rysownik"/);
- assert.match(page,/Pierwsza wersja Rysownika 0\.10\.0/);
+ assert.match(page,/Wczesna wersja Rysownika/);
  assert.match(page,/\.rys-native/);assert.match(page,/\.rysownik/);
  assert.match(page,/id="latest-downloads"/);assert.match(page,/id="download-list"/);
 });
@@ -374,4 +374,33 @@ test('Top downloads show only a real available system and clear links for missin
  update(data);fail();
  assert.ok(!get('latest-downloads').innerHTML.includes('/releases/download/'));
  assert.ok(!get('latest-downloads').innerHTML.includes('href="#zmiany-'));
+});
+
+test('Galeria każdego projektu zawiera obrazy, miniatury i opisy dla jego systemów',async()=>{
+ const load=name=>readFile(new URL('../dist/'+name,import.meta.url),'utf8');
+ const catalog=JSON.parse((await load('index.html')).match(/const catalog = (\[[\s\S]*?\]);/)[1]);
+ const window={};
+ runInNewContext(await load('gallery-data.js'),{window});
+ const files=new Set();
+ for(const project of catalog){
+   const page=await load(project.id+'.html');
+   assert.match(page,/id="galeria"/);
+   assert.match(page,/src="\.\/gallery\.js/);
+   const views=window.studioShots[project.id];
+   assert.ok(views?.length,project.id);
+   for(const system of project.platforms||[project.platform])
+     assert.ok(views.some(s=>s.system===system),project.id+' / '+system);
+   for(const {file,version,title,w,h,points} of views){
+     assert.match(file,/^[a-z0-9-]+\.webp$/);
+     assert.match(version,/^\d+\.\d+(\.\d+)?$/);
+     assert.ok(title&&w>0&&h>0&&points.length>=2,file);
+     for(const [x,y,text] of points)assert.ok(x>0&&x<100&&y>0&&y<100&&text.trim(),file);
+     assert.ok(!files.has(file),file);
+     files.add(file);
+     for(const prefix of ['','sm-']){
+       const image=await readFile(new URL('../dist/shots/'+prefix+file,import.meta.url));
+       assert.equal(image.toString('ascii',8,12),'WEBP',file);
+     }
+   }
+ }
 });

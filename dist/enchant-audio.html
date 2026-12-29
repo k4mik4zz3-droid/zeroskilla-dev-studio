@@ -13,6 +13,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./studio.css?v=1697bf1c43df">
   <link rel="stylesheet" href="./project-page.css?v=68a2867cadf6">
+  <link rel="stylesheet" href="./showcase.css?v=a21530f5ee91">
 </head>
 <body class="project-page" data-project="enchant-audio">
   <a class="skip-link" href="#opis">Przejdź do opisu projektu</a>
@@ -24,16 +25,33 @@
     <nav class="breadcrumbs" aria-label="Ścieżka nawigacji"><a href="./#projekty">Projekty</a><span aria-hidden="true">/</span><span aria-current="page">Enchant Audio</span></nav>
     <section class="project-intro" aria-labelledby="project-title">
       <div><p class="eyebrow">APLIKACJA / DŹWIĘK</p>
-        <h1 class="project-title" id="project-title">Twój telefon<span class="title-dot">.</span><br>Twoje brzmienie<span class="title-dot">.</span></h1>
+        <h1 class="project-title" id="project-title">Enchant Audio<span class="title-dot">.</span></h1>
         <p class="project-lead">Enchant Audio to korektor dźwięku dla całego telefonu z Androidem: 15 pasm, wzmocnienie głośności, osobne pokrętła basu i sopranów, poziomy kanałów oraz dźwięk przestrzenny.</p>
-        <div class="project-tags"><span>Android</span><span>Pierwsza wersja 1.0.0</span></div>
+
         <div class="latest-downloads" id="latest-downloads" aria-label="Pobierz najnowszą wersję"><p class="latest-download-status" role="status">Sprawdzanie najnowszych wydań…</p></div>
-        <div class="hero-actions"><a class="button button-secondary" href="#funkcje">Poznaj funkcje ↗</a></div>
+        <div class="hero-actions"><a class="button button-secondary" href="#galeria">Galeria ↓</a><a class="button button-secondary" href="#funkcje">Funkcje</a><a class="button button-secondary" href="#historia">Historia aktualizacji ↓</a></div>
       </div>
-      <aside class="project-summary" aria-label="Informacje o projekcie" style="--project-color:#9d8cff;--project-glow:#23204a">
-        <img src="./enchant-audio-icon.png" width="120" height="120" alt="Ikona Enchant Audio" style="border-radius:26%;max-width:120px;height:auto">
-        <span class="summary-label">DOSTĘPNOŚĆ</span><strong id="availability">Sprawdzanie wydań…</strong><span>Android 10 i nowsze</span>
+      <aside class="project-summary" aria-label="Informacje o projekcie" style="--project-color:#9d8cff;--project-glow:#23204a"><img class="project-badge" src="./enchant-audio-icon.png" alt="" width="112" height="112"><span class="summary-label">DOSTĘPNOŚĆ</span><strong id="availability">Sprawdzanie wydań…</strong><span>Android 10 i nowsze</span>
       </aside>
+    </section>
+    <section class="tour" id="galeria" aria-labelledby="gallery-title">
+      <div class="tour-head"><div><p class="eyebrow">GALERIA</p><h2 id="gallery-title">Enchant Audio w praktyce<span class="title-dot">.</span></h2></div><div class="tour-filters"></div></div>
+      <div class="tour-slot">
+        <div class="tour-viewer" role="region" aria-label="Prezentacja funkcji">
+          <div class="tour-view">
+            <div class="tour-canvas"><div class="tour-photo"></div></div>
+            <div class="tour-info">
+              <div class="tour-actions"><button data-step="-1" aria-label="Poprzedni zrzut">←</button><span class="tour-number"></span><button data-step="1" aria-label="Następny zrzut">→</button><button class="tour-expand">Powiększ ↗</button></div>
+              <div aria-live="polite" aria-atomic="true"><p class="tour-meta"></p><h3></h3></div>
+              <ol class="tour-list"></ol><p class="tour-note" hidden></p>
+              <div class="tour-tools"><button class="tour-toggle">Ukryj punkty</button><button class="tour-save">Zapisz z opisem ↓</button><a class="tour-original" target="_blank" rel="noopener">Oryginał ↗</a></div>
+            </div>
+          </div>
+          <div class="tour-rail" aria-label="Miniatury"></div>
+        </div>
+      </div>
+      <dialog class="tour-modal" aria-label="Powiększony zrzut z opisem"></dialog>
+
     </section>
     <section class="project-description" id="funkcje" aria-labelledby="features-title">
       <p class="eyebrow">USTAW DŹWIĘK PO SWOJEMU</p><h2 id="features-title">Jeden panel dla muzyki, filmów i gier</h2>
@@ -50,7 +68,7 @@
     <section id="pobierz" class="project-downloads" aria-labelledby="downloads-title">
       <div class="section-top"><div><p class="eyebrow">POBIERANIE</p><h2 id="downloads-title">Enchant Audio na Twoim telefonie<span class="title-dot">.</span></h2><p class="section-description">Paczka APK na Androida 10 i nowsze.</p></div></div>
       <div id="download-list" class="download-list" aria-live="polite"><p class="download-loading">Wczytywanie aktualnych wydań…</p></div>
-      <p class="project-notice">To pierwsza wersja Enchant Audio. Działanie silnika sprawdzono na emulatorze Androida 16; na fizycznym telefonie aplikacja nie była jeszcze testowana, a brzmienia nie oceniano odsłuchowo.</p>
+      <p class="project-notice">Działanie silnika sprawdzono na emulatorze Androida 16; na fizycznym telefonie aplikacja nie była jeszcze testowana, a brzmienia nie oceniano odsłuchowo.</p>
       <div class="install-note"><h3>Dwa sposoby działania</h3><p>W trybie „Cały telefon” efekty działają od razu dla muzyki i filmów z większości aplikacji. Tryb „Sesje aplikacji” podpina efekty osobno do dźwięku każdej aplikacji, także gier; pełna lista aplikacji wymaga jednorazowego nadania uprawnienia z komputera poleceniem ADB, które aplikacja podaje do skopiowania.</p></div>
       <div class="install-note"><h3>Praca w tle</h3><p>Żeby system nie usypiał Enchant Audio, zezwól aplikacji na autostart i wyłącz dla niej oszczędzanie baterii. Wygląd tych ustawień zależy od producenta telefonu.</p></div>
       <div class="install-note"><h3>Co zależy od telefonu</h3><p>Aplikacja korzysta z efektów dźwięku wbudowanych w Androida. Dźwięk przestrzenny i sala działają tylko tam, gdzie telefon udostępnia te efekty; ekran „Stan silnika” pokazuje, co działa na danym urządzeniu.</p></div>
@@ -63,7 +81,9 @@
     <div class="back-to-catalog"><a class="button button-secondary" href="./#projekty">← Wróć do wszystkich projektów</a></div>
   </main>
   <footer class="footer"><div class="footer-inner container"><span>© <span id="year">2026</span> ZeroSkilla Dev Studio.</span><div class="footer-links"><a href="./#projekty">Wszystkie projekty</a><a href="https://github.com/k4mik4zz3-droid/zeroskilla-dev-studio/releases" target="_blank" rel="noopener noreferrer">Archiwum wydań ↗</a></div></div></footer>
-  <dialog class="gallery-dialog" id="gallery-dialog" aria-labelledby="lightbox-title"><div class="lightbox-bar"><h2 id="lightbox-title">Podgląd</h2><button type="button" id="gallery-close">×</button></div><figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption"></figcaption></figure><a id="gallery-original" href="#">Otwórz obraz</a><div class="lightbox-controls"><button type="button" id="gallery-prev">← Poprzedni</button><span id="gallery-count"></span><button type="button" id="gallery-next">Następny →</button></div></dialog>
+
   <script src="./release-feed.js?v=c1c56b9d3c20" defer></script>
-  <script src="./project-page.js?v=1b5560092304" defer></script>
+  <script src="./project-page.js?v=3002e89d5c4f" defer></script>
+<script src="./gallery-data.js?v=af67296b35d9" defer></script>
+  <script src="./gallery.js?v=7471d029faee" defer></script>
 </body></html>
